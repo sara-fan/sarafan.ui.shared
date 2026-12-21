@@ -1,6 +1,6 @@
 {
   "name": "@sara-fan/ui-shared",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "type": "module",
   "description": "Shared Sarafan browser problem, transport and privacy-safe observability primitives",
   "repository": {
@@ -36,11 +36,17 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@vitest/coverage-v8": "5.0.0",
-    "@vue/test-utils": "2.4.11",
-    "eslint": "10.9.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vue/test-utils": "2.6.0",
+    "eslint": "10.17.0",
     "jsdom": "30.0.1",
-    "vitest": "5.0.0",
+    "vitest": "5.1.2",
     "vue": "^3.5.43"
+  },
+  "overrides": {
+    "js-beautify": {
+      "editorconfig": "4.0.3",
+      "glob": "14.0.9"
+    }
   }
 }
